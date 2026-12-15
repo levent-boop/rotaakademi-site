@@ -341,3 +341,20 @@ p{margin:0}
 .legal__rel ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
 @media (min-width:960px){.legal{display:grid;grid-template-columns:240px 1fr;gap:2.4rem;max-width:1120px}.legal__toc{position:sticky;top:90px;align-self:start;margin-bottom:0}}
 .legal__toc ol{list-style:none;padding-left:0}
+
+/* Ödeme yöntemleri */
+.pay{margin-top:2.4rem;padding:1.6rem;border:1px solid var(--line-light);border-radius:18px;background:#fff}
+.pay h3{font-size:1.6rem;margin-bottom:1rem}
+.pay h4{font-size:1.15rem;margin:0 0 .5rem;font-family:var(--display)}
+.pay__grid{display:grid;gap:1.6rem}
+.pay__col p{margin:.5rem 0;line-height:1.65}
+.pay__dl{display:grid;gap:.7rem;margin:.6rem 0}
+.pay__dl div{display:grid;gap:.1rem}
+.pay__dl dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.pay__dl dd{margin:0;font-weight:600}
+.pay__iban{font-variant-numeric:lining-nums tabular-nums;letter-spacing:.04em;font-size:1.1rem;word-break:break-word}
+.pay__actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+.pay__status{font-weight:600;color:var(--gold-deep)}
+.pay__note{color:var(--muted);font-size:.95rem}
+@media (min-width:720px){.pay__grid{grid-template-columns:1fr 1fr;gap:2.4rem}}
+.pay button.btn{font-family:inherit;font-size:1rem;font-weight:600}
