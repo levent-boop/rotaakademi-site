@@ -65,3 +65,42 @@
     });
   });
 })();
+
+/* Örnek dosya gezintisi */
+(function () {
+  var root = document.getElementById('viewer');
+  if (!root) return;
+  var tabs = [].slice.call(root.querySelectorAll('[role="tab"]'));
+  var pages = [].slice.call(root.querySelectorAll('.pg'));
+  var prev = document.getElementById('v-prev'), next = document.getElementById('v-next'), count = document.getElementById('v-count');
+  var cur = 0;
+  function show(i, focus) {
+    cur = Math.max(0, Math.min(pages.length - 1, i));
+    pages.forEach(function (p, k) { p.classList.toggle('is-on', k === cur); });
+    tabs.forEach(function (t, k) {
+      t.setAttribute('aria-selected', k === cur ? 'true' : 'false');
+      t.setAttribute('tabindex', k === cur ? '0' : '-1');
+    });
+    count.textContent = 'Sayfa ' + (cur + 1) + ' / ' + pages.length;
+    prev.disabled = cur === 0; next.disabled = cur === pages.length - 1;
+    var t = tabs[cur];
+    if (t && t.scrollIntoView) { try { t.parentNode.scrollTo({ left: t.offsetLeft - 16, behavior: 'smooth' }); } catch (e) {} }
+    if (focus) t.focus();
+  }
+  tabs.forEach(function (t, k) {
+    t.addEventListener('click', function () { show(k); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); show(cur + 1, true); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(cur - 1, true); }
+    });
+  });
+  prev.addEventListener('click', function () { show(cur - 1); });
+  next.addEventListener('click', function () { show(cur + 1); });
+  var sx = null;
+  root.querySelector('.viewer__stage').addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  root.querySelector('.viewer__stage').addEventListener('touchend', function (e) {
+    if (sx === null) return; var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if (Math.abs(dx) > 60) show(cur + (dx < 0 ? 1 : -1));
+  });
+  show(0);
+})();
