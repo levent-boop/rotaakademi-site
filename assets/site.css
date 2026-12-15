@@ -314,3 +314,5 @@ p{margin:0}
 .video__body h3{font-size:1.15rem;line-height:1.25}
 .video__play{position:absolute;right:.8rem;bottom:.8rem;width:42px;height:42px}
 .video__play .icon{width:1.05rem;height:1.05rem;margin-left:2px}
+
+.plan__img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:10px;margin:0 0 1.1rem}
