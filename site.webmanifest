@@ -1,1 +1,23 @@
-{"name":"Rota Akademi","short_name":"Rota Akademi","lang":"tr","start_url":"/","display":"browser","background_color":"#0A1424","theme_color":"#0A1424","icons":[{"src":"/assets/icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/assets/icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "id": "/",
+  "name": "Rota Akademi - Levent Akkaya",
+  "short_name": "Rota Akademi",
+  "description": "Kişiye özel Esma-ül Hüsna Anahtar Çalışması, haftalık Esma düzeni ve burç yorumları.",
+  "lang": "tr",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A1424",
+  "theme_color": "#0A1424",
+  "icons": [
+    {"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Bu haftanın Esmaları", "short_name": "Haftalık Esmalar", "url": "/haftalik-esmalar/?source=shortcut", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Haftalık burç yorumları", "short_name": "Burç yorumları", "url": "/haftalik-burc-yorumlari/?source=shortcut", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Çalışmalar ve paketler", "short_name": "Çalışmalar", "url": "/?source=shortcut#calismalar", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Reiki eğitimleri", "short_name": "Reiki", "url": "/reiki/?source=shortcut", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]}
+  ]
+}

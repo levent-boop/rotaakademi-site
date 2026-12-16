@@ -104,3 +104,36 @@
   });
   show(0);
 })();
+
+/* Uygulama (PWA): servis çalışanı kaydı, kurulum düğmeleri */
+(function () {
+  if (!('serviceWorker' in navigator) || location.protocol !== 'https:') return;
+  var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (standalone) {
+    var sec = document.getElementById('uygulama');
+    if (sec) { sec.hidden = true; sec.style.display = 'none'; }
+  }
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(function () {});
+  });
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
+    document.querySelectorAll('.js-rota-install').forEach(function (b) {
+      b.hidden = false;
+      b.onclick = function () {
+        if (!deferred) return;
+        deferred.prompt();
+        deferred.userChoice.finally(function () {
+          deferred = null;
+          document.querySelectorAll('.js-rota-install').forEach(function (x) { x.hidden = true; });
+        });
+      };
+    });
+  });
+  window.addEventListener('appinstalled', function () {
+    deferred = null;
+    document.querySelectorAll('.js-rota-install').forEach(function (x) { x.hidden = true; });
+  });
+})();

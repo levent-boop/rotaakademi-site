@@ -836,3 +836,20 @@ button.btn{font-family:inherit;font-size:1rem}
 }
 @media (max-width:400px){.brand__sub{font-size:.54rem;letter-spacing:.05em}.brand{gap:.5rem}}
 @media (max-width:350px){.brand__sub{font-size:.48rem;letter-spacing:.01em}}
+
+/* Uygulama bölümü */
+.appx{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-top:2rem}
+@media (min-width:820px){.appx{grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}}
+.appx__card{padding:1.5rem;border:1px solid var(--line-light);border-radius:14px;background:var(--paper)}
+.appx__card h3{font-family:var(--display);font-size:1.55rem;margin:0 0 1rem;color:var(--ink)}
+.appx__links{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.appx__links a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:46px;padding:.7rem 1rem;border:1px solid var(--line-light);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.appx__links a::after{content:"\2192";color:var(--gold-deep)}
+.appx__links a:hover{background:var(--ink);color:var(--paper)}
+.appx__links a:hover::after{color:var(--gold-light)}
+.appx__card p{margin:.6rem 0 0;color:var(--ink)}
+.appx__card ol{margin:.35rem 0 .9rem;padding-left:1.25rem;color:var(--muted);line-height:1.65}
+.appx__card .appx__hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.appx__card .js-rota-install{margin-top:.4rem}
+.appx__card .js-rota-install[hidden]{display:none}
+.appx__note{margin:1.3rem 0 0;font-size:.9rem;color:var(--muted);text-align:center}
