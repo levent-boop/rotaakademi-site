@@ -739,7 +739,7 @@ button.btn{font-family:inherit;font-size:1rem}
 .esl-more summary::after{content:"+";float:right;font-size:1.3rem;line-height:1}
 .esl-more[open] summary::after{content:"–"}
 .esl-more__body{padding:0 1.2rem 1.2rem}
-.esl-more__body h4{font-family:var(--display);font-size:1.3rem;margin:1.2rem 0 .4rem}
+.esl-more__body h2{font-family:var(--display);font-size:1.3rem;margin:1.2rem 0 .4rem}
 .esl-more__body p{line-height:1.75;margin-bottom:.8rem}
 .esl-tools{padding:1.2rem;border:1px solid var(--line-light);border-radius:16px;background:var(--ivory);margin-bottom:1.4rem}
 .esl-tools label{display:block;font-weight:600;margin-bottom:.5rem}
