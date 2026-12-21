@@ -854,12 +854,13 @@ button.btn{font-family:inherit;font-size:1rem}
 .appx__card .js-rota-install[hidden]{display:none}
 .appx__note{margin:1.3rem 0 0;font-size:.9rem;color:var(--muted);text-align:center}
 
-/* IBAN ile öde: tıklayınca açılan bölüm */
-.pay__ibanbox{margin:1rem 0 .4rem;border:1.5px solid var(--gold-deep);border-radius:14px;background:#fffdf8}
-.pay__ibanbox summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:48px;padding:.7rem 1rem;font-weight:700;color:var(--gold-deep)}
+/* IBAN ile öde: tıklayınca açılan bölüm (belirgin düğme görünümü) */
+.pay__ibanbox{margin:1.1rem 0 .4rem;border:2px solid var(--gold-deep);border-radius:14px;background:#fffdf8;overflow:hidden}
+.pay__ibanbox summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:62px;padding:.9rem 1.1rem;background:var(--gold);color:var(--navy-900);font-size:1.3rem;font-weight:800;line-height:1.2}
+.pay__ibanbox summary:hover{background:var(--gold-light)}
 .pay__ibanbox summary::-webkit-details-marker{display:none}
-.pay__ibanbox summary span{font-weight:500;font-size:.9rem;color:var(--muted)}
-.pay__ibanbox summary::after{content:"+";font-size:1.4rem;line-height:1;margin-left:auto}
+.pay__ibanbox summary span{font-weight:600;font-size:1rem;color:var(--navy-900);opacity:.85}
+.pay__ibanbox summary::after{content:"+";font-size:1.9rem;font-weight:700;line-height:1;margin-left:auto}
 .pay__ibanbox[open] summary::after{content:"–"}
-.pay__ibanbox summary:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px;border-radius:12px}
-.pay__ibanbody{padding:0 1rem 1rem}
+.pay__ibanbox summary:focus-visible{outline:3px solid var(--navy-900);outline-offset:-4px}
+.pay__ibanbody{padding:1rem 1.1rem 1.1rem}
