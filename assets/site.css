@@ -931,3 +931,10 @@ button.btn{font-family:inherit;font-size:1rem}
 .pay--short{margin-top:2rem}
 .pay--short .pay__lead{margin:0;color:var(--ink)}
 .rk__cmp--lbl .rk__cr span[role=cell]:nth-child(2)::before,.rk__cmp--lbl .rk__cr span[role=cell]:nth-child(3)::before{content:attr(data-l) ": "}
+
+/* Kundalini Reiki: slogan ve 6 adımlı süreç */
+.cp__slogan{font-family:var(--display);font-size:clamp(1.45rem,4.6vw,2.1rem);line-height:1.15;color:var(--gold);letter-spacing:.01em;margin:-.3rem 0 .9rem}
+.cp__slogan::before{content:"";display:inline-block;width:1.6rem;height:2px;background:var(--gold);vertical-align:middle;margin-right:.7rem}
+.rkt__list small strong,.rk__slogan{color:var(--gold-deep);font-weight:600}
+.rk__slogan{display:block;font-family:var(--display);font-size:1.15rem;margin:.1rem 0 .3rem}
+@media (min-width:1000px){.steps--3{grid-template-columns:repeat(3,1fr)}}
