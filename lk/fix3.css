@@ -1,0 +1,95 @@
+/* ROTA-FIX-3-START */
+#rota .appx{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-top:2rem}
+#rota .appx__card{padding:1.5rem;border:1px solid var(--line-light);border-radius:14px;background:var(--paper)}
+#rota .appx__card h3{font-family:var(--display);font-size:1.55rem;margin:0 0 1rem;color:var(--ink)}
+#rota .appx__links{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+#rota .appx__links a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:46px;padding:.7rem 1rem;border:1px solid var(--line-light);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+#rota .appx__links a::after{content:"\2192";color:var(--gold-deep)}
+#rota .appx__links a:hover{background:var(--ink);color:var(--paper)}
+#rota .appx__links a:hover::after{color:var(--gold-light)}
+#rota .appx__card p{margin:.6rem 0 0;color:var(--ink)}
+#rota .appx__card ol{margin:.35rem 0 .9rem;padding-left:1.25rem;color:var(--muted);line-height:1.65}
+#rota .appx__card .appx__hint{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+#rota .appx__card .js-rota-install{margin-top:.4rem}
+#rota .appx__card .js-rota-install[hidden]{display:none}
+#rota .appx__note{margin:1.3rem 0 0;font-size:.9rem;color:var(--muted);text-align:center}
+#rota .pay__ibanbox{margin:1.1rem 0 .4rem;border:2px solid var(--gold-deep);border-radius:14px;background:#fffdf8;overflow:hidden}
+#rota .pay__ibanbox summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;min-height:62px;padding:.9rem 1.1rem;background:var(--gold);color:var(--navy-900);font-size:1.3rem;font-weight:800;line-height:1.2}
+#rota .pay__ibanbox summary:hover{background:var(--gold-light)}
+#rota .pay__ibanbox summary::-webkit-details-marker{display:none}
+#rota .pay__ibanbox summary span{font-weight:600;font-size:1rem;color:var(--navy-900);opacity:.85}
+#rota .pay__ibanbox summary::after{content:"+";font-size:1.9rem;font-weight:700;line-height:1;margin-left:auto}
+#rota .pay__ibanbox[open] summary::after{content:"–"}
+#rota .pay__ibanbox summary:focus-visible{outline:3px solid var(--navy-900);outline-offset:-4px}
+#rota .pay__ibanbody{padding:1rem 1.1rem 1.1rem}
+#rota .cp__crumbs{position:relative;display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:center;padding-top:1.4rem;font-size:.88rem;color:var(--mist)}
+#rota .cp__crumbs a{color:var(--gold-light);text-decoration:underline;text-underline-offset:3px}
+#rota .cp__crumbs span[aria-current]{color:#fff}
+#rota .cp__hero{position:relative;display:grid;gap:2rem;padding:1.6rem 0 2.8rem}
+#rota .cp__hero h1{font-size:clamp(2.2rem,6.6vw,3.7rem);margin:.7rem 0 1rem}
+#rota .cp__fig{margin:0}
+#rota .cp__fig img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:1px solid var(--line-dark)}
+#rota .cp__pricebar{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .8rem;margin-top:1.3rem}
+#rota .cp__pricebar b{font-family:var(--display);font-size:2.4rem;font-weight:600;line-height:1;color:var(--gold-light)}
+#rota .cp__pricebar small{color:var(--mist);font-size:.88rem}
+#rota .cp__pricebar .rk__chip{align-self:center;background:rgba(231,207,152,.15);color:var(--gold-light)}
+#rota .cp__two{display:grid;gap:2rem}
+#rota .cp__prose h2{font-size:clamp(1.9rem,5vw,2.7rem);margin:.5rem 0 1rem}
+#rota .cp__prose p{color:var(--ink);margin-top:.8rem;max-width:38rem}
+#rota .cp__box{padding:1.5rem;border:1px solid var(--gold);border-radius:18px;background:#fff;box-shadow:0 18px 40px -26px rgba(122,92,31,.5)}
+#rota .cp__box h3{font-size:1.6rem;margin-bottom:.9rem}
+#rota .cp__incl{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+#rota .cp__incl li{display:flex;gap:.65rem;align-items:flex-start;font-size:1rem}
+#rota .cp__incl .icon{width:1.15rem;height:1.15rem;color:var(--gold-deep);margin-top:.3rem}
+#rota .cp__small{font-size:.9rem;color:var(--muted);margin-top:1rem;max-width:42rem}
+#rota .cp__small a{color:var(--gold-deep);font-weight:600}
+#rota .cp__need{display:grid;gap:1.4rem}
+#rota .cp__need h2{font-size:clamp(1.8rem,4.6vw,2.5rem);margin-top:.5rem}
+#rota .cp__sample{display:grid;gap:1.2rem;align-items:center;padding:1.6rem;border:1px solid var(--line-light);border-radius:18px;background:#fff}
+#rota .cp__sample h2{font-size:clamp(1.7rem,4.4vw,2.3rem);margin:.4rem 0 .6rem}
+#rota .cp__sample p{color:var(--muted)}
+#rota .cp__faq{max-width:46rem}
+#rota .cp__faq summary{font-size:1.25rem}
+#rota .cp__faq a{color:var(--gold-deep);font-weight:600}
+#rota .cp__buy{display:grid;gap:.9rem;max-width:34rem;padding:1.6rem;border:1px solid var(--gold);border-radius:18px;background:#fff;box-shadow:0 18px 40px -24px rgba(122,92,31,.55)}
+#rota .cp__buy-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+#rota .cp__buy-chips:empty{display:none}
+#rota .cp__buy-pre{font-size:.93rem;color:var(--muted)}
+#rota .cp__buy .plan__actions{margin-top:.4rem}
+#rota .cp__others{display:grid;gap:1.6rem}
+#rota .cp__ocol h3{font-size:1.5rem;margin-bottom:.8rem}
+#rota .cp__olist{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+#rota .cp__olist a{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 1rem;border:1px solid var(--line-light);border-radius:14px;background:var(--paper);text-decoration:none;min-height:56px}
+#rota .cp__olist a:hover{border-color:var(--gold);background:#fff}
+#rota .cp__olist b{display:block;font-family:var(--display);font-size:1.2rem;font-weight:600;line-height:1.2}
+#rota .cp__olist small{display:block;color:var(--muted);font-size:.88rem;margin-top:.1rem}
+#rota .cp__olist .icon{color:var(--gold-deep)}
+#rota .cp__scope{max-width:46rem}
+#rota .cp__lead2{font-size:1.1rem;color:var(--ink);margin:0 0 .8rem}
+#rota .cp__pre{margin:.4rem 0 1rem;font-size:.98rem}
+#rota .cp__body p{font-size:1rem;color:var(--ink)}
+#rota .cp__body h4{font-size:1.35rem;margin:1.5rem 0 .5rem}
+#rota .cp__body .rk__list li{font-size:1rem}
+#rota .cp__body .rk__chakras li{border-color:var(--line-light);background:#fff}
+#rota .cp__body .rk__chakras b{color:var(--ink)}
+#rota .cp__body .rk__chakras span:not(.rk__cn){color:var(--gold-deep)}
+#rota .cp__body .rk__chakras p{color:var(--muted)}
+#rota .plan__text{color:var(--muted);font-size:.98rem}
+#rota .plan__actions--one{margin-top:auto}
+#rota .rk__card .rk__act .btn{width:100%}
+#rota .cp__pricebar b,#rota .cp__olist b,#rota .cp__faq summary,#rota .cp__box h3,#rota .cp__buy .plan__price b{font-variant-numeric:lining-nums}
+#rota .pay--short{margin-top:2rem}
+#rota .pay--short .pay__lead{margin:0;color:var(--ink)}
+#rota .rk__cmp--lbl .rk__cr span[role=cell]:nth-child(2)::before,#rota .rk__cmp--lbl .rk__cr span[role=cell]:nth-child(3)::before{content:attr(data-l) ": "}
+#rota .cp__slogan{font-family:var(--display);font-size:clamp(1.45rem,4.6vw,2.1rem);line-height:1.15;color:var(--gold);letter-spacing:.01em;margin:-.3rem 0 .9rem}
+#rota .cp__slogan::before{content:"";display:inline-block;width:1.6rem;height:2px;background:var(--gold);vertical-align:middle;margin-right:.7rem}
+#rota .rkt__list small strong,#rota .rk__slogan{color:var(--gold-deep);font-weight:600}
+#rota .rk__slogan{display:block;font-family:var(--display);font-size:1.15rem;margin:.1rem 0 .3rem}
+#rota .topic--cur{border-color:var(--gold);background:#fff;box-shadow:0 14px 30px -22px rgba(122,92,31,.5)}
+#rota .topic h3 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
+#rota .topic__cur{display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--navy-900);background:var(--gold-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.45rem}
+@media (min-width:820px){#rota .appx{grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}}
+@media (min-width:860px){#rota .cp__hero--img{grid-template-columns:1.2fr .8fr;align-items:center;gap:3rem}#rota .cp__sample{grid-template-columns:1fr auto;gap:2rem;padding:2rem}#rota .cp__others{grid-template-columns:1fr 1fr;gap:2.4rem}}
+@media (min-width:900px){#rota .cp__two{grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}#rota .cp__need{grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:start}}
+@media (min-width:1000px){#rota .steps--3{grid-template-columns:repeat(3,1fr)}}
+/* ROTA-FIX-3-END */

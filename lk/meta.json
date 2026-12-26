@@ -1,0 +1,145 @@
+{
+ "/esma-anahtar-calismasi/": {
+  "file": "esma-anahtar-calismasi.html",
+  "title": "Esma-ül Hüsna Anahtar Çalışması",
+  "meta_title": "Anahtar Çalışması: Size Özel 41 Günlük Esma-ül Hüsna Programı | Levent Akkaya",
+  "meta_desc": "Levent Akkaya ile kişiye özel 41 günlük Esma-ül Hüsna programı: önce tanışma görüşmesi, sonra size yazılmış 50–55 sayfalık PDF. Süreç, kapsam ve fiyat.",
+  "key": "anahtar-calismasi",
+  "group": "esma",
+  "parent": "/",
+  "slug": "esma-anahtar-calismasi",
+  "img": "anahtar-calismasi.jpg"
+ },
+ "/kisisel-dogum-haritasi-analizi/": {
+  "file": "kisisel-dogum-haritasi-analizi.html",
+  "title": "Doğum Haritası Analizi",
+  "meta_title": "Kişisel Doğum Haritası Analizi: 25–35 Sayfalık PDF | Levent Akkaya",
+  "meta_desc": "Levent Akkaya'dan kişisel doğum haritası analizi: ilk telefon görüşmesi, harita görselli 25–35 sayfalık PDF ve sonrasında sesli değerlendirme. Kapsam ve başvuru.",
+  "key": "dogum-haritasi-analizi",
+  "group": "esma",
+  "parent": "/",
+  "slug": "kisisel-dogum-haritasi-analizi",
+  "img": "dogum-haritasi-analizi.jpg"
+ },
+ "/anahtar-ve-harita-paketi/": {
+  "file": "anahtar-ve-harita-paketi.html",
+  "title": "Esma-ül Hüsna Anahtar Çalışması + Doğum Haritası Analizi",
+  "meta_title": "Anahtar Çalışması + Doğum Haritası Analizi Paketi | Levent Akkaya",
+  "meta_desc": "41 günlük kişiye özel Esma-ül Hüsna programı ile 25–35 sayfalık doğum haritası analizi tek pakette: iki PDF, bir ön görüşme ve sesli değerlendirme.",
+  "key": "anahtar-calismasi-dogum-haritasi-paketi",
+  "group": "esma",
+  "parent": "/",
+  "slug": "anahtar-ve-harita-paketi",
+  "img": "anahtar-paket.jpg"
+ },
+ "/on-iki-aylik-gokyuzu-rehberi/": {
+  "file": "on-iki-aylik-gokyuzu-rehberi.html",
+  "title": "Kişiye Özel 1 Yıllık Gökyüzü Rehberi",
+  "meta_title": "1 Yıllık Gökyüzü Rehberi: Ay Ay Kişisel Astroloji PDF'i | Levent Akkaya",
+  "meta_desc": "Levent Akkaya'dan kişiye özel 1 yıllık gökyüzü rehberi: 12 ayı ay ay anlatan PDF, ön telefon görüşmesi ve teslim sonrası telefon değerlendirmesi.",
+  "key": "yillik-gokyuzu-rehberi",
+  "group": "esma",
+  "parent": "/",
+  "slug": "on-iki-aylik-gokyuzu-rehberi",
+  "img": null
+ },
+ "/harita-ve-gokyuzu-rehberi-paketi/": {
+  "file": "harita-ve-gokyuzu-rehberi-paketi.html",
+  "title": "Doğum Haritası + 1 Yıllık Gökyüzü Rehberi",
+  "meta_title": "Doğum Haritası + 1 Yıllık Gökyüzü Rehberi Paketi | Levent Akkaya",
+  "meta_desc": "Doğum haritası analizi ve 1 yıllık gökyüzü rehberi bir arada: haritanız ve önümüzdeki 12 ay için iki kişisel PDF, ön görüşme ve telefon değerlendirmesi.",
+  "key": "dogum-haritasi-yillik-gokyuzu-rehberi",
+  "group": "esma",
+  "parent": "/",
+  "slug": "harita-ve-gokyuzu-rehberi-paketi",
+  "img": null
+ },
+ "/reiki/usui-1-seviye/": {
+  "file": "reiki__usui-1-seviye.html",
+  "title": "Usui Reiki 1. Seviye",
+  "meta_title": "Usui Reiki 1. Seviye Eğitimi ve Uyumlaması | Levent Akkaya",
+  "meta_desc": "Usui Reiki 1. Seviye (Şifa Ellerinizde Başlar): evrensel yaşam enerjisini ellerle aktarmayı öğrenin. 60 dakikalık eğitim, 20 dakikalık uzaktan uyumlama ve soy ağacına bağlı sertifika.",
+  "key": "usui-1",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "usui-1-seviye",
+  "img": null
+ },
+ "/reiki/usui-2-seviye/": {
+  "file": "reiki__usui-2-seviye.html",
+  "title": "Usui Reiki 2. Seviye",
+  "meta_title": "Usui Reiki 2. Seviye Eğitimi ve Uyumlaması | Levent Akkaya",
+  "meta_desc": "Usui Reiki 2. Seviye (Şifa Mesafe Tanımaz): Reiki sembolleri ve uzaktan şifa çalışmaları. 60 dakikalık eğitim, 20 dakikalık uzaktan uyumlama ve soy ağacına bağlı sertifika.",
+  "key": "usui-2",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "usui-2-seviye",
+  "img": null
+ },
+ "/reiki/usui-3a-3b-usta-ogretmen/": {
+  "file": "reiki__usui-3a-3b-usta-ogretmen.html",
+  "title": "Usui Reiki 3A–3B Master / Teacher",
+  "meta_title": "Usui Reiki 3A–3B Master ve Teacher Eğitimi | Levent Akkaya",
+  "meta_desc": "Usui Reiki 3A–3B Master ve Teacher (Usta Olun, Öğretin): ustalık ve usta öğreticilik tek programda. 60 dakikalık eğitim, uzaktan uyumlama ve soy ağacına bağlı ortak sertifika.",
+  "key": "usui-3",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "usui-3a-3b-usta-ogretmen",
+  "img": null
+ },
+ "/reiki/kundalini-reiki-egitimi/": {
+  "file": "reiki__kundalini-reiki-egitimi.html",
+  "title": "Kundalini Reiki Master",
+  "meta_title": "Kundalini Reiki Master Eğitimi ve Uyumlaması | Levent Akkaya",
+  "meta_desc": "Kundalini Reiki (Dikkat: Yüksek Voltaj): köklenme, özgüven ve karmik temizlik için hızlı ve güçlü sistem. Üç seviye, yaklaşık 10 gün, tek 60 dakikalık Zoom dersi, soy ağacına bağlı Master belgesi.",
+  "key": "kundalini",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "kundalini-reiki-egitimi",
+  "img": null
+ },
+ "/reiki/altin-ucgen-uyumlamasi/": {
+  "file": "reiki__altin-ucgen-uyumlamasi.html",
+  "title": "Altın Üçgen İnisiyasyonu",
+  "meta_title": "Altın Üçgen İnisiyasyonu: Üçüncü Göz Aktivasyonu | Levent Akkaya",
+  "meta_desc": "Altın Üçgen (Golden Triangle Healing System, Üçüncü Göz Aktivasyonu): sezgi, imajinasyon ve enerji aktarımını yükselten tek seviyeli sistem. 45 dakikalık ders, uyumlama ve yüksek çözünürlüklü sertifika.",
+  "key": "altin-ucgen",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "altin-ucgen-uyumlamasi",
+  "img": null
+ },
+ "/reiki/gumus-mor-alev-egitimi/": {
+  "file": "reiki__gumus-mor-alev-egitimi.html",
+  "title": "Gümüş Mor Alev (GMA)",
+  "meta_title": "Gümüş Mor Alev (GMA) Eğitimi ve Uyumlaması | Levent Akkaya",
+  "meta_desc": "Gümüş Mor Alev (GMA): negatif enerjiyi yakarak pozitife dönüştüren arınma ve korunma sistemi. Tek seviye, 45 dakikalık bilgi aktarımı, 20 dakikalık uyumlama ve yüksek çözünürlüklü sertifika.",
+  "key": "gma",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "gumus-mor-alev-egitimi",
+  "img": null
+ },
+ "/reiki/21-gun-reiki-sifa-calismasi/": {
+  "file": "reiki__21-gun-reiki-sifa-calismasi.html",
+  "title": "Kişiye Özel 21 Gün Reiki Şifa",
+  "meta_title": "Kişiye Özel 21 Gün Reiki Şifa | Kişiye Özel 21 Günlük Çalışma | Rota Akademi",
+  "meta_desc": "Kişiye Özel 21 Gün Reiki Şifa: ihtiyaç görüşmesi, 30 dakikalık kişisel kayıt ve 21 gün her gün Reiki çalışması. Kapsam, süreç ve katılım.",
+  "key": "reiki-sifa-21",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "21-gun-reiki-sifa-calismasi",
+  "img": null
+ },
+ "/reiki/21-gun-cakra-calismasi/": {
+  "file": "reiki__21-gun-cakra-calismasi.html",
+  "title": "21 Gün Çakra Şifalandırma",
+  "meta_title": "21 Gün Çakra Şifalandırma | Kişiye Özel 21 Günlük Çalışma | Rota Akademi",
+  "meta_desc": "21 Gün Çakra Şifalandırma: seçtiğiniz tek çakra için kişisel kayıt ve destekleyici Esma-ül Hüsna düzeni. Kapsam, süreç ve katılım.",
+  "key": "cakra-21",
+  "group": "reiki",
+  "parent": "/reiki/",
+  "slug": "21-gun-cakra-calismasi",
+  "img": null
+ }
+}
