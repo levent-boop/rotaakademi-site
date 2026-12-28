@@ -599,6 +599,8 @@ button.btn{font-family:inherit;font-size:1rem}
 .rk__card--dark .rk__body h4{color:var(--gold-light)}
 .rk__card--dark .rk__list li{color:var(--ivory)}
 .rk__card--dark .rk__q{border-color:var(--line-dark)}
+.rk__card--dark .btn--ink{border-color:var(--gold-light);color:var(--gold-light)}
+.rk__card--dark .btn--ink:hover{background:var(--gold-light);color:var(--navy-900)}
 .rk__top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
 .rk__num{width:1.9rem;height:1.9rem;border-radius:50%;background:var(--navy-800);color:var(--gold-light);display:grid;place-items:center;font-weight:700;font-size:.95rem}
 .rk__chip{display:inline-block;background:#efe6cf;color:var(--gold-deep);font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.25rem .7rem;border-radius:999px}
@@ -642,7 +644,7 @@ button.btn{font-family:inherit;font-size:1rem}
 .rk__cr span[role=cell]:nth-child(3)::before{content:"Kişiye Özel Reiki Şifa: ";font-weight:700;color:var(--navy-800)}
 .rk__flow{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1.4rem;padding:1rem 1.1rem;border:1px dashed var(--gold-deep);border-radius:12px;background:rgba(200,162,91,.1);font-size:.93rem}
 .rk__flow b{font-family:var(--display);font-size:1.15rem;margin-right:.4rem}
-.rk__flow span{background:#fff;border:1px solid var(--line-light);border-radius:999px;padding:.25rem .75rem}
+.rk__flow span{background:#fff;color:var(--navy-800);border:1px solid var(--line-light);border-radius:999px;padding:.25rem .75rem}
 .rk__flow i{color:var(--gold-deep);font-style:normal}
 .rk__steps{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;grid-template-columns:1fr}
 .rk__steps li{padding:1.1rem 1.2rem;border:1px solid var(--line-dark);border-radius:14px;background:rgba(255,255,255,.04)}
