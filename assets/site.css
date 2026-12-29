@@ -945,3 +945,29 @@ button.btn{font-family:inherit;font-size:1rem}
 .topic--cur{border-color:var(--gold);background:#fff;box-shadow:0 14px 30px -22px rgba(122,92,31,.5)}
 .topic h3 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
 .topic__cur{display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--navy-900);background:var(--gold-light);padding:.15rem .6rem;border-radius:999px;margin-bottom:.45rem}
+
+.foto{margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line-light)}
+.foto img{display:block;width:100%;height:auto}
+.foto--dark{border-color:var(--line-dark)}
+.foto--prose{margin-top:2.4rem}
+.rkt__side{display:grid;gap:1.4rem;align-content:start}
+.rk__grid{display:grid;gap:2rem}
+@media(min-width:960px){.rk__grid{grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center}}
+
+/* Ana sayfa giriş bandı */
+.hero--bant{background:#050b1a}
+.bant{position:relative;display:block}
+.bant img{display:block;width:100%;height:auto;aspect-ratio:1100/946;max-height:62vh;object-fit:cover;object-position:50% 20%}
+.bant::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(180deg,rgba(5,11,26,0),#050b1a)}
+.hero--bant .hero__grid{padding-top:.4rem}
+@media(min-width:960px){
+  .bant{position:absolute;inset:0}
+  .bant img{height:100%;max-height:none;aspect-ratio:auto;object-position:8% 10%}
+  .bant::after{inset:0;height:auto;background:linear-gradient(90deg,rgba(5,11,26,0) 34%,rgba(5,11,26,.62) 58%,rgba(5,11,26,.5) 100%)}
+  .hero--bant .hero__grid{grid-template-columns:1fr;padding-top:4.6rem;padding-bottom:4.2rem}
+  .hero--bant .hero__copy{margin-left:51%}
+  .hero--bant h1{font-size:clamp(2.5rem,4.1vw,3.7rem)}
+}
+/* Menü ile logo alt yazısı çakışmasın */
+.brand__mark{flex:none}
+@media(min-width:960px){.brand__sub{display:none}}
